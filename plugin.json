@@ -1,0 +1,17 @@
+{
+  "name": "aia-n8n-business-workflow-design",
+  "displayName": "Thiết kế luồng tự động hóa n8n doanh nghiệp có xử lý lỗi và Retry",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/aia-n8n-business-workflow-design",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Thiết kế luồng tự động hóa n8n doanh nghiệp có xử lý lỗi và Retry - Thiết kế kiến trúc luồng tự động hóa doanh nghiệp trên n8n (hoặc Make) đạt chuẩn sản xuất | AI Skill AI Agent & BI",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill aia-n8n-business-workflow-design cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho aia-n8n-business-workflow-design"
+  ]
+}
